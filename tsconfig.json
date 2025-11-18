@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Configuración de Vite/React */
+    "moduleResolution": "node",
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx" /* <-- ESTA LÍNEA ARREGLA TODO */,
+
+    /* Reglas estrictas */
+    "strict": true
+  },
+  "include": ["src"] /* Le dice que solo mire en la carpeta 'src' */
+}
